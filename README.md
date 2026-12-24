@@ -1,19 +1,30 @@
-# mos-docker-templates
+# MOS Docker Templates
 
-Docker-App-Store-Templates (JSON-Format) für [MOS](https://mos-official.net), gepflegt von [anym001](https://github.com/anym001).
+**Install these containers on [MOS](https://mos-official.net) with prefilled settings.** The
+templates are in the JSON format of the MOS Docker app store.
 
-## Enthaltene Templates
+## Templates
 
-| Template | Image | Beschreibung |
+| Template | Image | Description |
 |---|---|---|
-| [bitcoind](docker/bitcoind.json) | `ghcr.io/anym001/docker-bitcoind` | Voller Bitcoin-Core-Node |
-| [electrs](docker/electrs.json) | `ghcr.io/anym001/docker-electrs` | Electrum-Server (Rust), Companion zu bitcoind |
-| [healthlog](docker/healthlog.json) | `ghcr.io/anym001/healthlog` | Self-hosted Analyse-Engine für Apple-Health-Daten |
-| [pocketlog](docker/pocketlog.json) | `ghcr.io/anym001/pocketlog` | Self-hosted Haushaltsbuch (PWA) |
-| [pocketlog-importer](docker/pocketlog-importer.json) | `ghcr.io/anym001/pocketlog-importer` | Import-Companion für PocketLog |
-| [portfolio-performance](docker/portfolio-performance.json) | `ghcr.io/ich777/portfolio-performance` | Portfolio-Tracking-Tool (Drittanbieter-Image) |
-| [teddycloud](docker/teddycloud.json) | `ghcr.io/toniebox-reverse-engineering/teddycloud` | Selbst gehosteter Toniebox-Cloud-Ersatz (Drittanbieter-Image) |
+| [bitcoind](docker/bitcoind.json) | `ghcr.io/anym001/docker-bitcoind` | Bitcoin Core full node |
+| [electrs](docker/electrs.json) | `ghcr.io/anym001/docker-electrs` | Electrum server (Rust), companion to bitcoind |
+| [healthlog](docker/healthlog.json) | `ghcr.io/anym001/healthlog` | Self-hosted Apple Health analysis |
+| [pocketlog](docker/pocketlog.json) | `ghcr.io/anym001/pocketlog` | Self-hosted household budget book (PWA) |
+| [pocketlog-importer](docker/pocketlog-importer.json) | `ghcr.io/anym001/pocketlog-importer` | Bank CSV importer for PocketLog |
+| [portfolio-performance](docker/portfolio-performance.json) | `ghcr.io/ich777/portfolio-performance` | Portfolio tracking tool (third-party image) |
+| [teddycloud](docker/teddycloud.json) | `ghcr.io/toniebox-reverse-engineering/teddycloud` | Self-hosted Toniebox cloud replacement (third-party image) |
 
-## Lizenz / Haftung
+## Contributing
 
-Diese Templates werden ohne Gewähr bereitgestellt. Für die zugrundeliegenden Anwendungen gelten jeweils deren eigene Lizenzen.
+Bug reports and pull requests are welcome. For problems with an application itself, please use
+the repository of that application.
+
+## License
+
+The templates are provided without warranty. The applications they install have their own
+licenses.
+
+---
+
+Built with [Claude Code](https://claude.com/claude-code)
