@@ -1,0 +1,11 @@
+version: 2
+updates:
+  # GitHub Actions: keep the pinned SHAs in the workflow fresh.
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    groups:
+      github-actions:
+        patterns:
+          - "*"
